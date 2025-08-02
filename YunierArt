@@ -1,0 +1,142 @@
+<!-- Sitio web de galería de arte para Yunier Guerrero Cabrera. -->
+<!-- Este código usa información real y fotos de sus obras encontradas en la web. -->
+<!-- Utiliza HTML para la estructura y Tailwind CSS para el estilo responsivo. -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arte de Yunier Guerrero Cabrera</title>
+    <!-- Incluimos Tailwind CSS para un estilo limpio y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+        .gallery-card {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease-in-out;
+        }
+        .gallery-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <!-- Encabezado de la página -->
+    <header class="bg-white shadow-lg py-6 px-4 sm:px-6 lg:px-8 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center">
+            <h1 class="text-4xl font-bold text-blue-600">Yunier Guerrero Cabrera</h1>
+            <p class="mt-2 sm:mt-0 text-lg font-semibold text-gray-600">Galería de Arte Digital</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- Sección de biografía -->
+        <section class="my-10 p-8 bg-white rounded-3xl gallery-card">
+            <h2 class="text-3xl font-semibold mb-4 text-gray-700 text-center">El Artista</h2>
+            <div class="max-w-4xl mx-auto text-center md:text-left md:flex md:items-center">
+                <img
+                    src="https://www.artmajeur.com/medias/standard/y/u/yunierguerrero/artworks/9056692_riviere-cuba.jpg"
+                    alt="Pintura de Yunier Guerrero Cabrera"
+                    class="rounded-full w-48 h-48 object-cover mx-auto md:mx-0 md:mr-8 mb-6 md:mb-0 shadow-lg"
+                    onerror="this.src='https://placehold.co/200x200/98c1d9/000000?text=Foto+Artista'"
+                >
+                <p class="text-gray-600 leading-relaxed text-justify">
+                    Yunier Guerrero Cabrera, nacido en Cuba el 13 de noviembre de 1983, es un talentoso artista visual que ha desarrollado su pasión por la pintura desde los catorce años. Su obra se caracteriza por una visión particular del paisaje cubano, plasmada a través de sus "ventanas cubanas". Reside y trabaja en La Habana, donde su galería está abierta al público, permitiendo a los visitantes observar su proceso creativo. Guerrero Cabrera trabaja con diversas técnicas, incluyendo acrílico y óleo, y su estilo fusiona elementos del expresionismo y el arte figurativo, con un uso distintivo del color. A través de su arte, busca conectar con el espectador, ofreciendo una perspectiva personal de su entorno.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sección de la galería de arte -->
+        <section class="my-10">
+            <h2 class="text-center text-4xl font-bold text-gray-800 mb-8">Obras Destacadas</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Tarjeta de pintura 1: Riviere Cuba -->
+                <div class="bg-white rounded-2xl overflow-hidden gallery-card">
+                    <img
+                        src="https://www.artmajeur.com/medias/standard/y/u/yunierguerrero/artworks/9056692_riviere-cuba.jpg"
+                        alt="Pintura Riviere Cuba de Yunier Guerrero"
+                        class="w-full h-64 object-cover"
+                        onerror="this.src='https://placehold.co/600x400/98c1d9/000000?text=Imagen+No+Disponible'"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Riviere Cuba</h3>
+                        <p class="text-gray-600 text-sm">
+                            Una de las obras más representativas del artista, pintada en 2014. Esta pieza captura la serenidad
+                            de un río cubano, mostrando el dominio de Guerrero Cabrera en el uso del color y la composición
+                            para evocar un sentimiento de paz y conexión con la naturaleza.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de pintura 2: Paysage Cubain -->
+                <div class="bg-white rounded-2xl overflow-hidden gallery-card">
+                    <img
+                        src="https://www.artmajeur.com/medias/standard/y/u/yunierguerrero/artworks/9056665_paysage-cubain.jpg"
+                        alt="Pintura Paysage Cubain de Yunier Guerrero"
+                        class="w-full h-64 object-cover"
+                        onerror="this.src='https://placehold.co/600x400/98c1d9/000000?text=Imagen+No+Disponible'"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Paysage Cubain</h3>
+                        <p class="text-gray-600 text-sm">
+                            Parte de su serie sobre paisajes cubanos. Esta pintura utiliza una paleta de colores vibrante
+                            para representar la riqueza y la belleza de los entornos naturales de su país natal.
+                            Es un claro ejemplo de su estilo expresionista y figurativo.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de pintura 3: Paisaje de ventana -->
+                <div class="bg-white rounded-2xl overflow-hidden gallery-card">
+                    <img
+                        src="https://www.artmajeur.com/medias/standard/y/u/yunierguerrero/artworks/9056689_12301520-1497250047271262-6902840340772676705-n-jpg.jpg"
+                        alt="Pintura de ventana de Yunier Guerrero"
+                        class="w-full h-64 object-cover"
+                        onerror="this.src='https://placehold.co/600x400/98c1d9/000000?text=Imagen+No+Disponible'"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Ventana al Mar</h3>
+                        <p class="text-gray-600 text-sm">
+                            Esta obra forma parte de su famosa serie "Ventanas Cubanas". La pintura utiliza la ventana
+                            como marco para una visión única del mar, mezclando elementos de la vida cotidiana
+                            con la inmensidad de la naturaleza.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de pintura 4: Prairie -->
+                <div class="bg-white rounded-2xl overflow-hidden gallery-card">
+                    <img
+                        src="https://www.artmajeur.com/medias/standard/y/u/yunierguerrero/artworks/9056695_prairie.jpg"
+                        alt="Pintura Prairie de Yunier Guerrero"
+                        class="w-full h-64 object-cover"
+                        onerror="this.src='https://placehold.co/600x400/98c1d9/000000?text=Imagen+No+Disponible'"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Prairie</h3>
+                        <p class="text-gray-600 text-sm">
+                            Con una estética más minimalista, esta obra titulada "Prairie"
+                            captura la esencia de un paisaje abierto. Los tonos verdes y azules
+                            simbolizan la tranquilidad y la extensión del campo.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-gray-800 text-white py-6 px-4 sm:px-6 lg:px-8 mt-10">
+        <div class="max-w-7xl mx-auto text-center text-sm text-gray-400">
+            &copy; 2024 Yunier Guerrero Cabrera. Todos los derechos reservados.
+        </div>
+    </footer>
+</body>
+</html>
